@@ -5,7 +5,7 @@ set -euo pipefail
 URL="${1:?give the https URL of the site}"
 case "$URL" in https://*) ;; *) echo "URL must start with https://"; exit 1;; esac
 URL="${URL%/}"
-for f in submission.json submission/04_Demo.txt docs/06_deployment.md; do
+for f in submission.json submission/04_Demo.txt; do
   sed -i.bak "s#SITE_URL_PLACEHOLDER#$URL#g" "$f" && rm -f "$f.bak"
 done
 git add -A

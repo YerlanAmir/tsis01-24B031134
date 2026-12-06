@@ -12,9 +12,8 @@ No host or domain was bought.
 
 ## Public URL
 
-SITE_URL_PLACEHOLDER
-
-(also in `submission.json` → `site_url` and `submission/04_Demo.txt`)
+The public HTTPS address of the InfinityFree subdomain is recorded in `submission.json` (`site_url`) and
+`submission/04_Demo.txt`; it is set in the final commit just before the `v1.0` tag (script `tools/finalize.sh`).
 
 ## Release tag
 
