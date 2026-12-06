@@ -46,7 +46,7 @@ Attached: tsis01-template.zip, Lesson 14 - Software Engineering - TSIS 01.pdf, T
 The agent first read both PDFs and the template, then replied:
 
 ```text
-Делаю TSIS #01 целиком: сайт на 3 языках + весь репозиторий (docs, диаграммы, CSV, AI-обмены, PDF-отчёты, pptx) по шаблону. В конце дам архив и точную инструкцию: что запушить на GitHub, как залить на InfinityFree и что вписать в форму. GitHub-репо и хостинг за тебя создать не смогу — это 15–20 минут твоих действий, оставь на них время до 23:59.
+Делаю TSIS #01 целиком: сайт на 3 языках + весь репозиторий (docs, диаграммы, CSV, AI-обмены, PDF-отчёты, pptx) по шаблону. В конце дам архив и точную инструкцию: что запушить на GitHub, как залить на InfinityFree и что вписать в форму. GitHub-репо и хостинг за тебя создать не смогу — это 15–20 минут твоих действий.
 ```
 
 Its plan (visible as its next actions): requirements baseline and backlog (T1) → content/privacy (T2) → sitemap, wireframes, UML, design decisions (T3) → generate the site (T4/T5) → automated tests (T6) → independent agent review (T7) → deployment instructions, reflection, PDFs and presentation (T8), committing after every stage.
