@@ -1,0 +1,13 @@
+flowchart TD
+  ROOT["/ (index.html)<br/>one page, kk / ru / en"]
+  ROOT --> H["Header: name, nav, lang-kk / lang-ru / lang-en, menu button"]
+  ROOT --> I["#intro"]
+  ROOT --> E["#education"]
+  ROOT --> S["#subjects"]
+  ROOT --> A["#activities"]
+  ROOT --> P["#projects"]
+  ROOT --> PL["#plans"]
+  ROOT --> C["#contact"]
+  ROOT --> PR["#privacy"]
+  ROOT -.-> NF["/404.html<br/>kk / ru / en, link back to /"]
+  C -.-> GH["github.com/YerlanAmir (external, HTTPS)"]

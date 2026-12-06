@@ -1,0 +1,46 @@
+classDiagram
+  class IndexHtml {
+    <<page>>
+    header nav
+    section[data-section] x8
+    data-i18n keys
+    English fallback text
+  }
+  class NotFoundHtml {
+    <<page 404>>
+    data-i18n keys
+    link to /
+  }
+  class StyleCss {
+    <<stylesheet>>
+    CSS variables (colours)
+    mobile-first grid
+    focus and reduced-motion rules
+  }
+  class I18nJs {
+    <<content>>
+    +I18N: kk, ru, en
+    +SUPPORTED: string[]
+  }
+  class MainJs {
+    <<behaviour>>
+    +pickLanguage() string
+    +applyLanguage(lang)
+    +saveLanguage(lang)
+    +toggleMenu()
+    +revealOnScroll()
+  }
+  class Htaccess {
+    <<server config>>
+    force HTTPS
+    ErrorDocument 404
+    security headers
+  }
+  IndexHtml --> StyleCss : link
+  IndexHtml --> I18nJs : script
+  IndexHtml --> MainJs : script
+  NotFoundHtml --> StyleCss
+  NotFoundHtml --> I18nJs
+  NotFoundHtml --> MainJs
+  MainJs ..> I18nJs : reads I18N
+  Htaccess ..> NotFoundHtml : serves on 404

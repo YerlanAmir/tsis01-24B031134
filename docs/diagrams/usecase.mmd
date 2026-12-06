@@ -1,0 +1,19 @@
+flowchart LR
+  V(["Visitor<br/>(teacher, classmate, recruiter)"])
+  O(["Owner<br/>(Amir)"])
+  subgraph Site["Personal website (static, HTTPS)"]
+    UC1(("Read sections"))
+    UC2(("Switch language kk/ru/en"))
+    UC3(("Navigate with menu / keyboard"))
+    UC4(("Open GitHub profile"))
+    UC5(("Read privacy statement"))
+    UC6(("Update content in i18n.js"))
+    UC7(("Deploy to InfinityFree via File Manager / FTP"))
+  end
+  V --- UC1
+  V --- UC2
+  V --- UC3
+  V --- UC4
+  V --- UC5
+  O --- UC6
+  O --- UC7

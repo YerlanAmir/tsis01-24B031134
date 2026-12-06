@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="700" viewBox="0 0 420 700" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">
+<rect x="1" y="1" width="418" height="698" fill="#fff" stroke="#333"/>
+<text x="10" y="20" font-weight="bold">Mobile wireframe (375 px) – low fidelity</text>
+<rect x="22" y="30" width="376" height="660" fill="#fff" stroke="#000" stroke-width="2" rx="18"/>
+<rect x="34" y="45" width="352" height="46" fill="#eee" stroke="#555"/>
+<text x="46" y="73" font-weight="bold">AY Amir</text>
+<rect x="160" y="55" width="34" height="26" fill="#fff" stroke="#555"/><text x="166" y="73">KK</text>
+<rect x="198" y="55" width="34" height="26" fill="#fff" stroke="#555"/><text x="204" y="73">RU</text>
+<rect x="236" y="55" width="34" height="26" fill="#ccc" stroke="#555"/><text x="242" y="73">EN</text>
+<rect x="330" y="55" width="44" height="26" fill="#ddd" stroke="#555"/><text x="342" y="73">☰</text>
+<text x="200" y="110" font-size="11">language buttons always visible; ☰ = data-testid="menu"</text>
+<rect x="210" y="120" width="176" height="150" fill="#fafafa" stroke="#555" stroke-dasharray="4"/>
+<text x="220" y="140">open menu:</text><text x="220" y="160">Education</text><text x="220" y="180">Subjects</text><text x="220" y="200">Activities</text><text x="220" y="220">Projects</text><text x="220" y="240">Plans</text><text x="220" y="260">Contact</text>
+<rect x="34" y="120" width="166" height="150" fill="#f6f6f6" stroke="#555"/>
+<text x="44" y="150" font-weight="bold" font-size="16">Hi, I'm</text><text x="44" y="170" font-weight="bold" font-size="16">Amir Yerlan</text><text x="44" y="195">short intro</text>
+<g fill="#fff" stroke="#555"><rect x="34" y="285" width="352" height="60"/><rect x="34" y="355" width="352" height="60"/><rect x="34" y="425" width="352" height="40"/><rect x="34" y="470" width="352" height="40"/><rect x="34" y="515" width="352" height="40"/><rect x="34" y="560" width="352" height="40"/></g>
+<text x="44" y="320">Education: KBTU card</text><text x="44" y="390">Education: Daryn card</text><text x="44" y="450">Subjects – 1 column</text><text x="44" y="495">Activities</text><text x="44" y="540">Projects</text><text x="44" y="585">Plans</text>
+<rect x="34" y="610" width="352" height="66" fill="#eee" stroke="#555"/><text x="44" y="640">Contact (GitHub) + Privacy</text><text x="44" y="660">Footer</text>
+</svg>
