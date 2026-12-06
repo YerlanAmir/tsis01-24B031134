@@ -8,29 +8,31 @@
 The prompt below is copied exactly as I sent it (the first part is the text of the MS Teams assignment, then my request and my personal facts):
 
 ```text
-TSIS
-Due today at 11:59 PM•Multiple submissions allowed
-Instructions
-You must complete the form provided via the MS Forms link. This is MANDATORY.
-Failure to do so will result in a score of 0.
-All assignments are graded exclusively based on this form.
-First, complete the assignment as described in "Lesson 14 - Software Engineering - TSIS 01.pdf," then format it according to the "TSIS #01 Submission Guide.pdf" for submission and grading.
-Read the instructions in the file "TSIS #01 Submission Guide.pdf 1" carefully.
-TSIS
-[... text of the MS Forms page: fields 1-9 (Student ID, Full name, Group, Website URL, Repository URL, Commit SHA of v1.0, Vibe-coding platform, Vibe-coding project link, Test login) ...]
-нужно выполнить данную работу
-
-ID: 24B031134
-Name : Amir Yerlan
-Group: 16:00-19:00
-ВТиПО,ШИТиИ
-
-1. Школа интернат имени Дарын год выпуска 2023-2024
-2. Calculus,Philosophy,Discrete Structures,Linear algebra for Engineers,statistics,History of Kazakhstan
-3. из интересов наверное смотреть на природу или почитать электронные книжки
-4. Отучиться и поступить на работу в приличную компанию
-5. https://github.com/YerlanAmir
-6. Әмір Ерлан
+I will provide you with the assignment instructions, the following PDF files, and my personal information.
+My personal information:
+Student ID: 24B031134
+Full Name: Amir Yerlan
+Group: Tuesday, 16:00–19:00
+Department: ВТиПО, ШИТиИ
+School: Daryn Boarding School
+Graduation year: 2023–2024
+Studied subjects: Calculus, Philosophy, Discrete Structures, Linear Algebra for Engineers, Statistics, History of Kazakhstan
+Interests: Enjoying nature and reading electronic books
+Career goal: To graduate and get a job at a reputable company
+GitHub profile: https://github.com/YerlanAmir
+Name: Әмір Ерлан
+Your task:
+First, carefully analyze all the provided PDF files. Follow the requirements from Lesson 14 and strictly follow the TSIS #01 Submission Guide.
+Help me complete the entire TSIS #01 assignment step by step. Create a clear task list based on the assignment requirements, explain what needs to be developed, and then help me implement the project.
+The final result must be ready for submission and must meet all grading requirements.
+Pay special attention to:
+All technical requirements.
+Website development and functionality.
+GitHub repository setup.
+Version control and creating the v1.0 release.
+Website deployment and public URL.
+Preparing all links and information required by the MS Forms submission.
+Do not skip any requirements from the PDFs. If something is unclear or missing, ask me before making assumptions. Explain each step in simple language.
 ```
 
 (The MS Forms field list was shortened with `[...]` only here, because it is the form itself, not part of the request. The full form text is in `ai/exchange-01.md`.)
