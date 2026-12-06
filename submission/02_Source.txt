@@ -1,2 +1,4 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/YerlanAmir/tsis01-24B031134
+Release tag: v1.0
+Vibe platform: Claude (claude.ai), model Claude Opus 5.5
+Vibe platform project: not shareable (private claude.ai chat; exact prompts and responses are in ai/ and submission/03_AI_Evidence.pdf)

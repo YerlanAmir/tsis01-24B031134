@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031134",
+  "full_name": "Amir Yerlan",
+  "group": "Tue, 16 - 19",
+  "site_url": "SITE_URL_PLACEHOLDER",
+  "repo_url": "https://github.com/YerlanAmir/tsis01-24B031134",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Claude",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,11 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Automated tests run in Chromium only",
+    "Language switching requires JavaScript; English fallback without JS",
+    "Single page for all languages; search engines mostly see English",
+    "No contact form; contact through GitHub only",
+    "InfinityFree free plan: manual upload, free SSL, hit limits"
+  ]
 }

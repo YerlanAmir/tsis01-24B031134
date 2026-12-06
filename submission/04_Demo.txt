@@ -1,4 +1,10 @@
-URL: https://
+URL: SITE_URL_PLACEHOLDER
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- Automated tests were run in Chromium only; Firefox and Safari checked manually only if noted in docs/06_deployment.md.
+- Language selection uses JavaScript; without JavaScript the English version is shown.
+- One page for all languages: search engines mostly index the English text.
+- No contact form by design; contact through GitHub only.
+- InfinityFree free plan: manual upload, free SSL certificate, possible slow response and daily hit limits.
+- Manual testing with another person and teacher checkpoints: see docs/04_testing.md and docs/08_checkpoints.md for what was actually done.
