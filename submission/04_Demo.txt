@@ -1,4 +1,4 @@
-URL: SITE_URL_PLACEHOLDER
+URL: https://amiryerlan.free.nf
 Commit: v1.0
 Test credentials: not required (the site has no login)
 Known limitations:
