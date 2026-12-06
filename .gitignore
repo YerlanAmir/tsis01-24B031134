@@ -1,0 +1,9 @@
+.env
+*.env
+.ftpconfig
+sftp-config.json
+.vscode/sftp.json
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
