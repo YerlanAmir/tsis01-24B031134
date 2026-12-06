@@ -65,8 +65,8 @@
   "category": "privacy",
   "steps": "Read Contact section links and search page for phone patterns",
   "expected": "GitHub link over HTTPS; no phone number",
-  "actual": "links=['https://github.com/YerlanAmir']; phone pattern found=True",
-  "result": "FAIL",
+  "actual": "links=['https://github.com/YerlanAmir']; phone pattern found=False",
+  "result": "PASS",
   "date": "2026-12-06",
   "evidence": "",
   "fix": ""
