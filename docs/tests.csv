@@ -1,1 +1,22 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,[auto local] Open home and click KK,All texts and title in kk; html lang=kk,html lang=kk; title='Әмір Ерлан — ҚБТУ студенті'; mismatched keys=0,PASS,2026-12-06,docs/evidence/local-t-01-kk.png,
+T-02,AC-02,language,[auto local] Open home and click RU,All texts and title in ru; html lang=ru,html lang=ru; title='Амир Ерлан — студент КБТУ'; mismatched keys=0,PASS,2026-12-06,docs/evidence/local-t-02-ru.png,
+T-03,AC-03,language,[auto local] Open home and click EN,All texts and title in en; html lang=en,html lang=en; title='Amir Yerlan — KBTU student'; mismatched keys=0,PASS,2026-12-06,docs/evidence/local-t-03-en.png,
+T-04,AC-04,content,[auto local] Open Education section (EN),"KBTU, major and previous school visible","KBTU, major and Daryn school found",PASS,2026-12-06,,
+T-05,AC-05,navigation,"[auto local] 375 px: tap menu, tap Plans","Menu opens, page scrolls to Plans, menu closes",hidden before=True; closed after=True; plans top=102px,PASS,2026-12-06,docs/evidence/local-t05-menu-open.png,
+T-06,AC-06,privacy,[auto local] Read Contact section links and search page for phone patterns,GitHub link over HTTPS; no phone number,links=['https://github.com/YerlanAmir']; phone pattern found=False,PASS,2026-12-06,,"Run 1 FAIL: phone regex matched the years ""2024 (2023""; regex narrowed to KZ phone formats (commit 02b4416)"
+T-07,AC-07,language,"[auto local] Select RU, open the home URL again without ?lang",Page opens in Russian,html lang=ru,PASS,2026-12-06,,
+T-08,AC-08,language,[auto local] Open /?lang=kk,Page opens in Kazakh,html lang=kk; h1=Әмір Ерлан,PASS,2026-12-06,,
+T-09,AC-09,error handling,[auto local] Open /no-such-page-xyz and switch to KK,"404 status, page in Kazakh with link to /",status=404; title='Бет табылмады — Әмір Ерлан',PASS,2026-12-06,docs/evidence/local-t09-404-kk.png,
+T-10,AC-10,accessibility,[auto local] Load page and press Tab once,Visible skip link with focus outline,focused=skip-link; outline=solid 3px,PASS,2026-12-06,docs/evidence/local-t10-skiplink.png,
+T-11,,structure,[auto local] List all [data-section] blocks,"intro, education, subjects, activities, projects, plans, contact, privacy","intro, education, subjects, activities, projects, plans, contact, privacy",PASS,2026-12-06,,
+T-12,,html,[auto local] Inspect head of index.html,"meta charset utf-8, viewport, meaningful title","{""cs"": true, ""vp"": true, ""cset"": ""UTF-8"", ""title"": ""Amir Yerlan — KBTU student""}",PASS,2026-12-06,,
+T-13,,accessibility,"[auto local] Check alt of every <img> in kk, ru, en",No image without alt,images without alt: 0,PASS,2026-12-06,,
+T-14,,security,[auto local] Search HTML for src/href starting with http://,No http:// references,insecure references: 0,PASS,2026-12-06,,
+T-15,AC-01,maintainability,"[auto local] Compare keys of I18N.kk, I18N.ru, I18N.en and keys used in HTML","Same keys, no empty strings, no unknown keys",76 keys each; differing=0; empty=0; unknown=0,PASS,2026-12-06,,
+T-16,,error handling,"[auto local] Load and use the page, collect console errors",No JavaScript errors,errors: [],PASS,2026-12-06,,
+T-17,AC-05,responsive,"[auto local] Open page at 375 px in kk, ru, en; measure scrollWidth",scrollWidth <= 375 and language buttons visible,kk: 375px buttons=True; ru: 375px buttons=True; en: 375px buttons=True,PASS,2026-12-06,docs/evidence/local-t17-mobile-kk.png,
+T-18,,error handling,"[auto local] Block localStorage, load page, click RU","No errors, language still switches",page errors=0; lang=ru,PASS,2026-12-06,,
+T-19,,accessibility,[auto local] Emulate prefers-reduced-motion and check a below-the-fold card,Card fully visible (opacity 1) without scrolling animation,opacity=1,PASS,2026-12-06,,
+T-20,,responsive,[auto local] Open page at 1280 px,"Navigation links visible, menu button hidden",nav visible=True,PASS,2026-12-06,docs/evidence/local-t20-desktop.png,
+T-21,,responsive,"[auto local] Open page at 320, 768, 860, 1024, 1180, 1440, 1920 px in kk, ru, en",No horizontal scrolling at any width,overflow: none,PASS,2026-12-06,,Added after defect D-02: header overflowed at 860-1180 px in kk/ru; nav breakpoint moved to 1180 px
