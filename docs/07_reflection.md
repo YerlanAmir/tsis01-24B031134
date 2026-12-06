@@ -30,8 +30,8 @@ languages myself and checked that no achievement or skill was invented.
 ## Remaining limitations
 
 - Automated tests ran only in Chromium; Firefox and Safari must be checked by hand.
-- Manual testing with another person is planned on the deployed site; if it is not finished before the tag, it is
-  listed as a known limitation instead of being reported as done.
+- The test with another person was short and informal (a friend used the live site and reported no problems);
+  a structured session with tasks and notes would give better evidence.
 - The language is chosen with JavaScript, so search engines mostly see the English version.
 - There are no teacher supervision checkpoints recorded for this project (see `08_checkpoints.md`).
 - The Projects section is short because I do not yet have many public projects; I preferred honesty to filler.

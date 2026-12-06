@@ -8,3 +8,4 @@ Known limitations:
 - No contact form by design; contact through GitHub only.
 - InfinityFree free plan: manual upload, free SSL certificate, possible slow response and daily hit limits.
 - Manual testing with another person and teacher checkpoints: see docs/04_testing.md and docs/08_checkpoints.md for what was actually done.
+- InfinityFree shows a JavaScript anti-bot check to automated clients; live-site checks were done manually.

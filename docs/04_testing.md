@@ -34,12 +34,14 @@ blocked `localStorage`, reduced motion. Screenshots go to `docs/evidence/`.
 | 1 | 2026-12-06 | 19/20 PASS – T-06 FAIL | `evidence/test-run-1-local.json` |
 | 2 | 2026-12-06 | 20/20 PASS after fixing the test (D-01) | – |
 | 3 | 2026-12-06 | 21/21 PASS after review fixes and D-02 fix | `evidence/test-run-3-local.json` |
+| 4 | 2026-12-06 | 5/5 manual checks on the deployed site PASS (T-22…T-26) | `tests.csv` |
 
 Limitations of the automated checks (honest):
 - Only the Chromium engine was available in the test environment (Firefox and WebKit could not be installed there).
   The mobile test uses an iPhone user agent and a 375 px touch viewport in Chromium, not a real Safari.
-- These runs were against the local copy. The same script must be run against the deployed URL
-  (`python3 tools/run_tests.py https://…`) – results are recorded in `06_deployment.md`.
+- These runs were against the local copy. Running the script against the deployed URL from the AI agent's
+  environment failed: InfinityFree's anti-bot protection blocks automated requests (`ERR_TUNNEL_CONNECTION_FAILED`).
+  The deployed site was therefore checked manually by me (T-22…T-25, `06_deployment.md`).
 
 ## Manual user testing
 
@@ -53,10 +55,12 @@ Protocol (5 minutes, on the tester's own phone):
 
 | ID | Tester (first name only, with consent) | Device / browser | Tasks done | Problems found | Fix |
 | --- | --- | --- | --- | --- | --- |
-| MT-01 | _to be filled after the session_ | | | | |
+| MT-01 | A friend (name not published) | Opened the deployed site on his own device (model not recorded) | Opened the site and used it on 6 Dec 2026 | None reported – he told me everything works | – |
+| MT-02 | Me (Amir Yerlan) | Own computer and own phone, deployed site | All four protocol tasks + HTTPS lock check | None | – |
 
-> Status at the time of writing (6 Dec 2026): **not yet carried out.** If it is not done before the v1.0 tag,
-> this row stays empty and it is listed as a known limitation – I do not report a test that did not happen.
+Honest note: the session with my friend was short and informal. I did not record his device model or time each
+task, so MT-01 shows only that another person used the live site without problems. A structured session with
+the protocol above is the next improvement.
 
 ## Defects and corrections
 

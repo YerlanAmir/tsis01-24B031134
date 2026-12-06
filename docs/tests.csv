@@ -20,3 +20,8 @@ T-18,,error handling,"[auto local] Block localStorage, load page, click RU","No 
 T-19,,accessibility,[auto local] Emulate prefers-reduced-motion and check a below-the-fold card,Card fully visible (opacity 1) without scrolling animation,opacity=1,PASS,2026-12-06,,
 T-20,,responsive,[auto local] Open page at 1280 px,"Navigation links visible, menu button hidden",nav visible=True,PASS,2026-12-06,docs/evidence/local-t20-desktop.png,
 T-21,,responsive,"[auto local] Open page at 320, 768, 860, 1024, 1180, 1440, 1920 px in kk, ru, en",No horizontal scrolling at any width,overflow: none,PASS,2026-12-06,,Added after defect D-02: header overflowed at 860-1180 px in kk/ru; nav breakpoint moved to 1180 px
+T-22,AC-06,deployed,"[manual, deployed] Open https://amiryerlan.free.nf on desktop","Lock icon, connection secure, page loads","Connection is secure, page loads",PASS,2026-12-06,manual check by student (no screenshot),
+T-23,AC-01,deployed,"[manual, deployed] Click KK, RU, EN on the live site",All text changes; Kazakh letters correct,All three languages work,PASS,2026-12-06,manual check by student (no screenshot),
+T-24,AC-09,deployed,"[manual, deployed] Open https://amiryerlan.free.nf/abc",404 page with link home,"404 page shown, link works",PASS,2026-12-06,manual check by student (no screenshot),
+T-25,AC-05,deployed,"[manual, deployed] Open the site on own phone, use menu and links",No sideways scrolling; menu opens and closes; links open,Works,PASS,2026-12-06,manual check by student (no screenshot),
+T-26,,user test,"[manual, deployed] A friend uses the live site on his own device",Visitor can use the site without help,Friend reported everything works (MT-01),PASS,2026-12-06,docs/04_testing.md MT-01,

@@ -68,7 +68,7 @@ s = base("Testing and quality")
 bullets(s, ["21 automated browser tests, every acceptance criterion traced (requirements.csv → tests.csv)",
             "Run 1: 19/20 – test defect D-01 (regex matched “2024 (2023”)",
             "D-02: header overflow at 860–1180 px in kk/ru → new breakpoint + test T-21",
-            "Final run: 21/21 PASS (local); same script runs against the deployed URL",
+            "Final run: 21/21 PASS local + 5 manual checks on the live site",
             "Security: HTTPS redirect, HSTS, CSP, textContent only, allow-listed ?lang=, no secrets in git"])
 
 s = base("AI workflow and agentic review")

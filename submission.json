@@ -18,6 +18,7 @@
     "Language switching requires JavaScript; English fallback without JS",
     "Single page for all languages; search engines mostly see English",
     "No contact form; contact through GitHub only",
-    "InfinityFree free plan: manual upload, free SSL, hit limits"
+    "InfinityFree free plan: manual upload, free SSL, hit limits",
+    "InfinityFree anti-bot check may block automated (non-browser) clients"
   ]
 }
