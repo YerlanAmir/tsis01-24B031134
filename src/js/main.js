@@ -31,7 +31,9 @@
 
   function t(lang, key) {
     var dict = I18N[lang] || I18N[DEFAULT_LANG];
-    return Object.prototype.hasOwnProperty.call(dict, key) ? dict[key] : I18N[DEFAULT_LANG][key];
+    if (Object.prototype.hasOwnProperty.call(dict, key)) return dict[key];
+    if (window.console) console.warn("i18n: missing key '" + key + "' for language '" + lang + "'");
+    return I18N[DEFAULT_LANG][key];
   }
 
   function applyLanguage(lang) {

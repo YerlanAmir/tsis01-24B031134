@@ -271,6 +271,21 @@ def main():
         record("T-20", "", "responsive", "Open page at 1280 px", "Navigation links visible, menu button hidden", ok,
                f"nav visible={pg.is_visible('#site-nav a[href=\"#education\"]')}", f"docs/evidence/{tag}-t20-desktop.png")
         ctx.close()
+
+        # T-21 no horizontal overflow at intermediate widths (defect D-02)
+        ctx = browser.new_context()
+        pg = ctx.new_page()
+        over = []
+        for w in (320, 768, 860, 1024, 1180, 1440, 1920):
+            pg.set_viewport_size({"width": w, "height": 800})
+            for lang in ("kk", "ru", "en"):
+                pg.goto(base + f"/?lang={lang}")
+                sw = pg.evaluate("document.documentElement.scrollWidth")
+                if sw > w:
+                    over.append(f"{lang}@{w}:{sw}")
+        record("T-21", "", "responsive", "Open page at 320, 768, 860, 1024, 1180, 1440, 1920 px in kk, ru, en",
+               "No horizontal scrolling at any width", not over, "overflow: " + (", ".join(over) or "none"))
+        ctx.close()
         browser.close()
 
     out = os.path.join(ROOT, "docs", f"tests-{tag}-run.json")

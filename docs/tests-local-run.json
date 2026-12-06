@@ -238,5 +238,17 @@
   "date": "2026-12-06",
   "evidence": "docs/evidence/local-t20-desktop.png",
   "fix": ""
+ },
+ {
+  "test_id": "T-21",
+  "ac_id": "",
+  "category": "responsive",
+  "steps": "Open page at 320, 768, 860, 1024, 1180, 1440, 1920 px in kk, ru, en",
+  "expected": "No horizontal scrolling at any width",
+  "actual": "overflow: none",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "",
+  "fix": ""
  }
 ]

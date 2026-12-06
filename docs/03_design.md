@@ -42,7 +42,7 @@ A static, client-side site. There is no server code and no database.
 | --- | --- |
 | `index.html` | Semantic structure: `header`, `nav`, `main`, eight `section` elements with `data-section`, `footer`. Every text node that is translated has a `data-i18n="key"` attribute. English text is in the HTML as a no-JavaScript fallback. |
 | `404.html` | Not-found page with the same header language buttons and a link home. |
-| `css/style.css` | All presentation: CSS custom properties for colours, mobile-first layout with CSS Grid, focus styles, `prefers-reduced-motion`. |
+| `css/style.css` | All presentation: CSS custom properties for colours, responsive CSS Grid layout (desktop-first `max-width` breakpoints at 1180, 900, 760, 640 px), focus styles, `prefers-reduced-motion`. |
 | `js/i18n.js` | **Content**: one dictionary `I18N = { kk: {...}, ru: {...}, en: {...} }` with identical keys. |
 | `js/main.js` | **Behaviour**: choose language, render texts, update `<html lang>`, `<title>`, meta description, `aria-pressed`, save choice, mobile menu, reveal animation. |
 | `.htaccess` | Apache (InfinityFree) config: redirect HTTP → HTTPS, `ErrorDocument 404 /404.html`, basic security headers, UTF-8 charset. |
@@ -50,8 +50,8 @@ A static, client-side site. There is no server code and no database.
 
 ## Navigation
 
-- Desktop (≥ 860 px): horizontal links in the header, always visible; language buttons on the right.
-- Mobile (< 860 px): links are inside a drop-down opened by the menu button (`data-testid="menu"`, `aria-expanded`, `aria-controls`). The three language buttons stay visible in the header on every screen width, so a visitor never has to open the menu to change language.
+- Desktop (≥ 1180 px): horizontal links in the header, always visible; language buttons on the right.
+- Mobile and tablet (< 1180 px): links are inside a drop-down opened by the menu button (`data-testid="menu"`, `aria-expanded`, `aria-controls`). The three language buttons stay visible in the header on every screen width, so a visitor never has to open the menu to change language.
 - Choosing a link scrolls to the section and closes the menu; `Escape` also closes it.
 - A skip link (“Skip to content”) is the first focusable element.
 
