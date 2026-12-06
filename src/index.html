@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amir Yerlan — KBTU student</title>
+  <meta name="description" content="Personal website of Amir Yerlan: studies at KBTU, completed subjects, interests and future plans.">
+  <meta name="theme-color" content="#0f5257">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-title-key="meta.title">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#intro" aria-label="Amir Yerlan">
+        <span class="brand-mark" aria-hidden="true">AY</span>
+        <span class="brand-name" data-i18n="intro.name">Amir Yerlan</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Main navigation">
+        <ul>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Interests</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Site language">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">KK</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      </div>
+
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="intro" class="hero" data-section="intro" aria-labelledby="intro-heading">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="intro.hello">Hi, I'm</p>
+          <h1 id="intro-heading" data-i18n="intro.name">Amir Yerlan</h1>
+          <p class="lead" data-i18n="intro.text">I study Computing Systems and Software at the School of Information Technology and Engineering, KBTU. I am learning to build reliable software.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/YerlanAmir" rel="noopener noreferrer" target="_blank" data-i18n="intro.cta">My GitHub</a>
+            <a class="btn btn-ghost" href="#education" data-i18n="intro.more">More about me</a>
+          </p>
+        </div>
+        <img class="hero-art" src="img/steppe.svg" width="480" height="320" alt="Simple illustration of mountains and the steppe" data-i18n-attr="alt:intro.img">
+      </div>
+    </section>
+
+    <section id="education" class="section" data-section="education" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading" data-i18n="education.title">Education</h2>
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <p class="card-tag">2024 —</p>
+            <h3 data-i18n="education.kbtu.title">Kazakh-British Technical University (KBTU)</h3>
+            <p data-i18n="education.kbtu.school">School of Information Technology and Engineering</p>
+            <p><strong data-i18n="education.kbtu.major">Major: Computing Systems and Software</strong></p>
+            <p class="muted" data-i18n="education.kbtu.since">Bachelor's student since 2024</p>
+          </article>
+          <article class="card reveal">
+            <p class="card-tag">— 2024</p>
+            <h3 data-i18n="education.school.title">Daryn Specialized Boarding School</h3>
+            <p data-i18n="education.school.text">A school for gifted children</p>
+            <p class="muted" data-i18n="education.school.year">Graduated in 2024 (2023–2024 school year)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="subjects" class="section section-alt" data-section="subjects" aria-labelledby="subjects-heading">
+      <div class="container">
+        <h2 id="subjects-heading" data-i18n="subjects.title">Completed subjects</h2>
+        <p class="section-lead" data-i18n="subjects.lead">Some of the subjects I have studied at university and what I learned in them.</p>
+        <ul class="grid grid-3 plain">
+          <li class="card reveal"><h3 data-i18n="subj.calc.t">Calculus</h3><p data-i18n="subj.calc.d">Limits, derivatives, integrals and how they are used in engineering problems.</p></li>
+          <li class="card reveal"><h3 data-i18n="subj.disc.t">Discrete Structures</h3><p data-i18n="subj.disc.d">Logic, sets, relations, combinatorics and graphs — the mathematics behind computer science.</p></li>
+          <li class="card reveal"><h3 data-i18n="subj.lin.t">Linear Algebra for Engineers</h3><p data-i18n="subj.lin.d">Vectors, matrices, systems of linear equations and eigenvalues.</p></li>
+          <li class="card reveal"><h3 data-i18n="subj.stat.t">Statistics</h3><p data-i18n="subj.stat.d">Descriptive statistics, probability, distributions and the basics of hypothesis testing.</p></li>
+          <li class="card reveal"><h3 data-i18n="subj.phil.t">Philosophy</h3><p data-i18n="subj.phil.d">Main philosophical questions and schools, critical thinking and argumentation.</p></li>
+          <li class="card reveal"><h3 data-i18n="subj.hist.t">History of Kazakhstan</h3><p data-i18n="subj.hist.d">The history of Kazakhstan from ancient times to independence.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="activities" class="section" data-section="activities" aria-labelledby="activities-heading">
+      <div class="container">
+        <h2 id="activities-heading" data-i18n="activities.title">Interests and achievements</h2>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <h3 data-i18n="act.hobby.t">My hobbies</h3>
+            <p data-i18n="act.hobby.d">I like watching nature and reading e-books — it helps me rest and find new ideas.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="act.extra.t">Outside class</h3>
+            <p data-i18n="act.extra.d">In my free time I learn programming on my own and publish my code on GitHub.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="act.ach.t">Achievements</h3>
+            <ul class="ticks">
+              <li data-i18n="act.ach.d1">Graduated from the Daryn Specialized Boarding School.</li>
+              <li data-i18n="act.ach.d2">Admitted to KBTU to study Computing Systems and Software.</li>
+              <li data-i18n="act.ach.d3">Built and published this personal website in three languages.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt" data-section="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" data-i18n="projects.title">Projects</h2>
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <h3 data-i18n="proj.site.t">This personal website (TSIS #01)</h3>
+            <p data-i18n="proj.site.d">A three-language website in HTML, CSS and JavaScript. Requirements, design, testing and launch are documented.</p>
+            <p><a class="link" href="https://github.com/YerlanAmir/tsis01-24B031134" rel="noopener noreferrer" target="_blank" data-i18n="proj.site.link">Source code</a></p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="proj.gh.t">GitHub profile</h3>
+            <p data-i18n="proj.gh.d">Code of my study projects and assignments.</p>
+            <p><a class="link" href="https://github.com/YerlanAmir" rel="noopener noreferrer" target="_blank" data-i18n="proj.gh.link">github.com/YerlanAmir</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="plans" class="section" data-section="plans" aria-labelledby="plans-heading">
+      <div class="container">
+        <h2 id="plans-heading" data-i18n="plans.title">Future plans</h2>
+        <ol class="timeline">
+          <li class="reveal"><h3 data-i18n="plans.study.t">Study</h3><p data-i18n="plans.study.d">Finish my bachelor's degree at KBTU and deepen my knowledge of software engineering.</p></li>
+          <li class="reveal"><h3 data-i18n="plans.career.t">Career</h3><p data-i18n="plans.career.d">Get a job at a reputable company where I can grow as an engineer.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt" data-section="contact" aria-labelledby="contact-heading">
+      <div class="container narrow">
+        <h2 id="contact-heading" data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.text">You can reach me through GitHub. To protect my personal data, I do not publish my phone number or address.</p>
+        <p><a class="btn btn-primary" href="https://github.com/YerlanAmir" rel="noopener noreferrer" target="_blank" data-i18n="contact.github">My GitHub profile</a></p>
+      </div>
+    </section>
+
+    <section id="privacy" class="section" data-section="privacy" aria-labelledby="privacy-heading">
+      <div class="container narrow">
+        <h2 id="privacy-heading" data-i18n="privacy.title">Privacy</h2>
+        <p data-i18n="privacy.p1">This site uses no cookies, analytics, forms or third-party scripts and collects no personal data.</p>
+        <p data-i18n="privacy.p2">Only your language choice is saved in your own browser (localStorage); you can clear it at any time.</p>
+        <p data-i18n="privacy.p3">I publish only information I am comfortable sharing: no phone number, address, grades or documents.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.text">© 2026 Amir Yerlan</p>
+      <p><a href="https://github.com/YerlanAmir/tsis01-24B031134" rel="noopener noreferrer" target="_blank" data-i18n="footer.source">Source code of this site</a></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
